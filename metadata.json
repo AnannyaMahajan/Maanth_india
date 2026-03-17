@@ -1,0 +1,9 @@
+{
+  "name": "Maanth - Premium Skill Exchange Marketplace",
+  "description": "A high-end platform for skill exchange and paid learning, featuring real-time chat, booking systems, and a vibrant skill economy.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
